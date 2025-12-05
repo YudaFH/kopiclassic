@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Palet warna kopi */
+@theme {
+  --color-brand-50:  #fdf6ee;
+  --color-brand-100: #f6e3cf;
+  --color-brand-200: #e8c7a0;
+  --color-brand-300: #d7a36d;
+  --color-brand-400: #c58442;
+  --color-brand-500: #a8622b;
+  --color-brand-600: #874b21;
+  --color-brand-700: #68381a;
+  --color-brand-800: #4b2812;
+  --color-brand-900: #331a0b;
+}
+
+@layer base {
+  body {
+    @apply bg-[#f9f4ee] text-stone-900 antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full
+           text-sm font-semibold bg-brand-700 text-amber-50
+           shadow-md shadow-brand-900/30 hover:bg-brand-600 transition;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-medium
+           bg-neutral-100 border border-neutral-300 text-neutral-700;
+  }
+
+  .card-surface {
+    @apply rounded-2xl bg-white border border-neutral-200 shadow-sm;
+  }
+}
